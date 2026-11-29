@@ -4,12 +4,52 @@
 <title>OB/Management/Psychology - AI tracked (49 journals)</title>
 <link>https://github.com/</link>
 <description>OB/Management/Psychology - AI tracked (49 journals)</description>
-<lastBuildDate>Sun, 29 Nov 2026 07:00:39 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 20:22:03 +0000</lastBuildDate>
+<item>
+<title><![CDATA[[MISQ] Bots With Empathy: Reactance Against Emotion-Aware AI Agents In Customer Service]]></title>
+<link>https://doi.org/10.25300/misq/2026/18683</link>
+<guid isPermaLink="false">https://doi.org/10.25300/misq/2026/18683</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<category>MIS Quarterly</category>
+<description><![CDATA[The advance of artificial intelligence (AI) technologies has enabled chatbots to be emotionally responsive. In customer service, expressing empathy is a critical component of employees’ emotional responsiveness and a popular recovery strategy following service failure. However, the impact of empathy expressed by a chatbot is less clear. In this research, we investigate how and why chatbot-expressed empathy after service failure may influence customers’ service evaluations differently from human-expressed empathy. Extending the psychological reactance literature, we propose that an empathetic chatbot may trigger customer reactance due to the unique nature of AI. We further propose that this reactance can undermine perceptions of a chatbot’s competence and warmth, ultimately leading to lower service evaluations. We conducted three experiments to test these predictions. The results support the predicted path through reactance and competence, while the evidence for warmth is mixed. Our theoretical framework and findings illuminate the nuanced and distinct role of empathy expressed by AI chatbots, and they suggest a critical need for chatbot developers and companies deploying emotional AI to be aware of customer reactance.]]></description>
+</item>
+<item>
+<title><![CDATA[[MISQ] When Bots Evaluate Humans: Delegation to Bots and the Reshaping of Authority]]></title>
+<link>https://doi.org/10.25300/misq/2026/18708</link>
+<guid isPermaLink="false">https://doi.org/10.25300/misq/2026/18708</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<category>MIS Quarterly</category>
+<description><![CDATA[Information systems scholars typically frame the delegation of tasks to AI-based bots as a means of improving efficiency and supporting decision-making. Yet when evaluative tasks are delegated to supervisory bots, authority is transferred to them as well. This study examines how such authority, once conferred on bots, is contested and redistributed by humans whose work is subject to the bot’s evaluation. We investigate this process in the context of Wikipedia, an online peer-production community in which an antivandalism bot was given the task of autonomously reverting vandalized, i.e., maliciously edited, contributions. Drawing on the concept of performative authority, we traced how community members negotiated the enactment of the bot’s newfound authority with the bot’s developers through authority-negotiation design moves. We found that these moves were the outcome of a recursive process marked by the redistribution of authority among actors in decisions about vandalism, the institutionalization of structures that shaped influence over authority, and the evolving actions of the bot itself, which triggered renewed contestation over time. Within the context of a peer-production community, our study offers fresh insight into how authority delegated to bots evolves as a dynamic co-creation process after delegation and how humans reclaim authority once it has been ceded to a supervisory bot. We shed light on how humans preserve authority, professional discretion, and the meaningfulness of their work in AI-mediated settings.]]></description>
+</item>
+<item>
+<title><![CDATA[[MISQ] Why Machine Learning Needs Theoretical Guidance to Support Future Theory Building]]></title>
+<link>https://doi.org/10.25300/misq/2025/18900</link>
+<guid isPermaLink="false">https://doi.org/10.25300/misq/2025/18900</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<category>MIS Quarterly</category>
+<description><![CDATA[Machine learning has long held intuitive appeal in aiding theory building, owing to its capacity to automatically uncover intricate patterns from vast amounts of observed data. Yet recent literature in organizational research has acknowledged a potential hurdle in utilizing machine learning for theory building: a lack of consistency in the machine learning output. This means that the same machine learning algorithm could learn predictively accurate yet theoretically contradictory patterns when applied to different samples from the same population, or even when run multiple times on the same sample. This article aims to address the fundamental question of whether, when, and how predictive accuracy implies theoretical pertinence in the context of using machine learning to support inductive theory building. Specifically, we offer theoretical arguments to establish the importance of ensuring that a machine learning algorithm’s assumptions regarding input data are properly aligned with the phenomena being studied. Building on these arguments, we develop a 2×2 framework that outlines the conditions under which four distinct types of machine learning algorithms may be better suited to facilitate inductive theory building in behavioral and organizational research.]]></description>
+</item>
+<item>
+<title><![CDATA[[MISQ] Symptoms and Their Temporal Distribution: An Interpretable AI Approach for Depression Detection On Social Media]]></title>
+<link>https://doi.org/10.25300/misq/2025/18897</link>
+<guid isPermaLink="false">https://doi.org/10.25300/misq/2025/18897</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<category>MIS Quarterly</category>
+<description><![CDATA[Depression is a common mental disorder involving a depressed mood or the loss of pleasure for long periods, which can have serious societal and financial impacts. Social media-based depression detection is an effective method for facilitating early intervention to mitigate these impacts. Because decisions about whether to intervene based on such detection can have significant consequences for individuals, the reliability and interpretability of the detection process are essential. Although a few studies have explained such decisions based on the importance of linguistic or demographic features, these explanations do not directly relate to depression diagnostic criteria that are based on symptoms. To fill this gap, we developed a “focused temporal prototype network” (FTPNet) to detect depression and provide interpretations based on depressive symptoms as well as their temporal distribution. Extensive evaluations using large-scale datasets show that FTPNet outperformed comprehensive benchmark methods with an F1-score of 0.864. Our results also reveal fine-grained and emerging manifestations of depressive symptoms, such as “sharing admiration for a different life,” that are unnoted in traditional depression surveys like the Patient Health Questionnaire-9 (PHQ-9). We further conducted a user study to demonstrate improved interpretability over the benchmark. This study contributes to the information systems literature by introducing an interpretable approach to depression detection that models the temporal distribution of depressive symptoms. In practice, multiple stakeholders, such as social media platforms and volunteers, could apply our approach to identify depressed users and deliver targeted assistance.]]></description>
+</item>
+<item>
+<title><![CDATA[[MISQ] Can I Touch Your Code? The Effects of Programming Style on Open Source Software Development]]></title>
+<link>https://doi.org/10.25300/misq/2026/17840</link>
+<guid isPermaLink="false">https://doi.org/10.25300/misq/2026/17840</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<category>MIS Quarterly</category>
+<description><![CDATA[Open source software (OSS) is an important component in the development of modern technologies, such as cloud computing and artificial intelligence algorithms. The OSS development process is characterized by diverse voluntary contributors and open membership to build software in a decentralized manner. As a result, variation in programming styles emerges in the software codebase. In this study, we introduce the concept of programming style inconsistency and argue for its importance in OSS development. As a characteristic of the codebase, programming style inconsistency arises naturally from diverse contributions and fluid membership in OSS, but it presents challenges to effective artifact-centric coordination. We propose that programming style inconsistency, which is reflected in the differences in programming styles within software components (i.e., the component level) and across the entire codebase of the software system (i.e., the system level), is negatively associated with the technical success of OSS. Furthermore, such negative associations are moderated by two artifact-centric coordination mechanisms; namely, they are mitigated at the system level by modularity (coordination through codebase) and strengthened at the component and system levels by open superposition (coordination through production patterns). We tested our research model with digital trace data from 1,817 JavaScript OSS projects on GitHub and measures of programming style inconsistency in the source code. Our results support the proposed hypotheses. Our study contributes to OSS coordination research by demonstrating the importance of programming style inconsistency in shaping coordination and OSS development success.]]></description>
+</item>
 <item>
 <title><![CDATA[[JVB] Daily job crafting with generative artificial intelligence: Implications for work meaningfulness and engagement]]></title>
 <link>https://www.sciencedirect.com/science/article/pii/S0001879126000916?dgcid=rss_sd_all</link>
 <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0001879126000916?dgcid=rss_sd_all</guid>
-<pubDate>Sun, 29 Nov 2026 07:00:38 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 20:22:01 +0000</pubDate>
 <category>Journal of Vocational Behavior</category>
 <description><![CDATA[ Publication date: December 2026   Source:  Journal of Vocational Behavior, Volume 171  Author(s): Neris Güven, Wendelien van Eerde, Almasa Sarabi, Corine Boon ]]></description>
 </item>
@@ -17,7 +57,7 @@
 <title><![CDATA[[JESP] Do people apply different norms to humans and large language models acting on their behalf? Evidence from norm elicitations in two canonical economic games]]></title>
 <link>https://www.sciencedirect.com/science/article/pii/S0022103126001216?dgcid=rss_sd_all</link>
 <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0022103126001216?dgcid=rss_sd_all</guid>
-<pubDate>Sun, 29 Nov 2026 07:00:30 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 20:21:53 +0000</pubDate>
 <category>Journal of Experimental Social Psychology</category>
 <description><![CDATA[ Publication date: November 2026   Source:  Journal of Experimental Social Psychology, Volume 127  Author(s): Paweł Niszczota, Elia Antoniou ]]></description>
 </item>
@@ -25,7 +65,7 @@
 <title><![CDATA[[Cog] AI is not as conscious as humans: Essentialism in mental state attributions to artificial systems]]></title>
 <link>https://www.sciencedirect.com/science/article/pii/S0010027726003021?dgcid=rss_sd_all</link>
 <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0010027726003021?dgcid=rss_sd_all</guid>
-<pubDate>Sun, 29 Nov 2026 07:00:27 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 20:21:51 +0000</pubDate>
 <category>Cognition</category>
 <description><![CDATA[ Publication date: January 2027   Source:  Cognition, Volume 278  Author(s): Louis Longin, Jurgis Karpus, Nadine Meertens, Bahador Bahrami, Ophelia Deroy ]]></description>
 </item>
@@ -33,7 +73,7 @@
 <title><![CDATA[[LQ] Psychological Reactions to Subordinates’ LLM Use at Work]]></title>
 <link>https://www.sciencedirect.com/science/article/pii/S1048984326000639?dgcid=rss_sd_all</link>
 <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S1048984326000639?dgcid=rss_sd_all</guid>
-<pubDate>Sun, 29 Nov 2026 07:00:16 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 20:21:39 +0000</pubDate>
 <category>Leadership Quarterly</category>
 <description><![CDATA[ Publication date: December 2026   Source:  The Leadership Quarterly, Volume 37, Issue 6  Author(s): Samuel Meyers, Roman Briker, Yochanan E. Bigman ]]></description>
 </item>
@@ -41,7 +81,7 @@
 <title><![CDATA[[LQ] Toward AI leadership: A systematic literature review of leadership behaviors enacted by conversational agents in psychosocial interventions]]></title>
 <link>https://www.sciencedirect.com/science/article/pii/S1048984326000743?dgcid=rss_sd_all</link>
 <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S1048984326000743?dgcid=rss_sd_all</guid>
-<pubDate>Sun, 29 Nov 2026 07:00:16 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 20:21:39 +0000</pubDate>
 <category>Leadership Quarterly</category>
 <description><![CDATA[ Publication date: January 2027   Source:  The Leadership Quarterly, Volume 38, Issue 1  Author(s): Sebastian Moder, Türkü Erengin, Simon Liegl, Markus Langer ]]></description>
 </item>
@@ -49,7 +89,7 @@
 <title><![CDATA[[RP] Synergistic gains between high skilled labor and workplace automation: The case of corporate innovation]]></title>
 <link>https://www.sciencedirect.com/science/article/pii/S0048733326002507?dgcid=rss_sd_all</link>
 <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0048733326002507?dgcid=rss_sd_all</guid>
-<pubDate>Sun, 29 Nov 2026 07:00:12 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 20:21:36 +0000</pubDate>
 <category>Research Policy</category>
 <description><![CDATA[ Publication date: January 2027   Source:  Research Policy, Volume 56, Issue 1  Author(s): Shiu-Yik Au, Gunchang Kim, Andréanne Tremblay ]]></description>
 </item>
@@ -57,7 +97,7 @@
 <title><![CDATA[[RP] Does training in AI affect PhD students' careers? Evidence from France]]></title>
 <link>https://www.sciencedirect.com/science/article/pii/S0048733326002581?dgcid=rss_sd_all</link>
 <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0048733326002581?dgcid=rss_sd_all</guid>
-<pubDate>Sun, 29 Nov 2026 07:00:12 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 20:21:36 +0000</pubDate>
 <category>Research Policy</category>
 <description><![CDATA[ Publication date: March 2027   Source:  Research Policy, Volume 56, Issue 2  Author(s): Pierre Boutros, Eliana Diodati, Michele Pezzoni, Fabiana Visentin ]]></description>
 </item>
@@ -65,7 +105,7 @@
 <title><![CDATA[[JSIS] AI recruitment and stakeholder concerns: an integrative framework]]></title>
 <link>https://www.sciencedirect.com/science/article/pii/S0963868726000326?dgcid=rss_sd_all</link>
 <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0963868726000326?dgcid=rss_sd_all</guid>
-<pubDate>Sun, 29 Nov 2026 07:00:12 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 20:21:35 +0000</pubDate>
 <category>Journal of Strategic Information Systems</category>
 <description><![CDATA[ Publication date: September 2026   Source:  The Journal of Strategic Information Systems, Volume 35, Issue 3  Author(s): Prima Ayundyayasti, Randy Yee Man Wong ]]></description>
 </item>
@@ -73,7 +113,7 @@
 <title><![CDATA[[JSIS] Do public opinions about ethics, layoffs, and hiring influence stock-market reactions to AI investment announcements? insights from 2010-2023]]></title>
 <link>https://www.sciencedirect.com/science/article/pii/S0963868726000442?dgcid=rss_sd_all</link>
 <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0963868726000442?dgcid=rss_sd_all</guid>
-<pubDate>Sun, 29 Nov 2026 07:00:12 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 20:21:35 +0000</pubDate>
 <category>Journal of Strategic Information Systems</category>
 <description><![CDATA[ Publication date: December 2026   Source:  The Journal of Strategic Information Systems, Volume 35, Issue 4  Author(s): Ankur Arora, Rajiv Sabherwal ]]></description>
 </item>
@@ -445,7 +485,7 @@
 <guid isPermaLink="false">https://doi.org/10.1177/00018392261498050</guid>
 <pubDate>Tue, 27 Oct 2026 00:00:00 +0000</pubDate>
 <category>Administrative Science Quarterly</category>
-<description><![CDATA[James Fishkin has spent more than three decades running Deliberative Polls-roughly 150 of them, on six continents, with topics ranging from Mongolian constitutional reform to South Korea's 2017 decision on completing the Shin Gori nuclear reactors.A Deliberative Poll convenes a randomly sampled microcosm of the relevant population to discuss a policy question, working through balanced briefing materials and expert panels, with measurements of opinions taken before and after.Can Deliberation Cure the Ills of Democracy? is his compact synthesis of that career.The book asks whether the accumulated empirical record supports a constructive theory of democratic redesign, and answers with a qualified yes.Deliberation, Fishkin argues, can depolarize partisan divisions, produce more thoughtful voters, and help protect the procedural guardrails of electoral democracy-provided that deliberation is institutionalized systematically rather than staged as an occasional showpiece.The book's argument proceeds in five chapters.The first frames the crisis: democratic recession abroad, extreme polarization in the U.S., rising attraction to technocratic and authoritarian alternatives, and a communication environment in which propaganda, social-media enclaves, and partisan priming distort the public's apparent will.The second chapter develops four criteria for popular control over who governs and what decisions are made: inclusion on an equal basis, meaningful choice among alternatives, deliberation on the merits, and impact on actual decisions.The third locates deliberation historically, from the Athenian Council of 500 BCE through James Madison's Federalist-era hopes for representative refinement in the United States, and presents Deliberative Polling as a modern way to convene a randomly sampled microcosm under balanced conditions.The fourth chapter delivers the empirical core, drawn from the "America in One Room" (p.81) experiments in which nationally representative samples of citizens convened, in person and online, to deliberate on contested policy questions over multi-day events, with their views measured before and after and compared against a control group that did not deliberate.The fifth chapter translates the findings into an institutional agenda.The empirical core is the heart of the book, and it is striking.At the 2019 "America in One Room" event, Republican support for forcing undocumented immigrants to return to their home countries fell 39 points after a weekend of moderated discussion; support for the U.S. immigration policy Deferred Action for Childhood Arrivals rose 25 points among Republicans.Democrats' support for a $15 federal minimum wage fell 24 points as rural participants raised concerns about small-business viability, and Democratic support for a proposed "baby bond" (p.84) program fell 41 points-the largest single movement in the experiment-after participants weighed deficit implications.In the 2021 online climate deliberation, with 962 pa]]></description>
+<description><![CDATA[James Fishkin has spent more than three decades running Deliberative Polls-roughly 150 of them, on six continents, with topics ranging from Mongolian constitutional reform to South Korea's 2017 decision on completing the Shin Gori nuclear reactors.A Deliberative Poll convenes a randomly sampled microcosm of the relevant population to discuss a policy question, working through balanced briefing materials and expert panels, with measurements of opinions taken before and after. Can Deliberation Cure the Ills of Democracy? is his compact synthesis of that career. The book asks whether the accumulated empirical record supports a constructive theory of democratic redesign, and answers with a qualified yes. Deliberation, Fishkin argues, can depolarize partisan divisions, produce more thoughtful voters, and help protect the procedural guardrails of electoral democracy-provided that deliberation is institutionalized systematically rather than staged as an occasional showpiece. The book's argument proceeds in five chapters. The first frames the crisis: democratic recession abroad, extreme polarization in the U.S., rising attraction to technocratic and authoritarian alternatives, and a communication environment in which propaganda, social-media enclaves, and partisan priming distort the public's apparent will. The second chapter develops four criteria for popular control over who governs and what decisions are made: inclusion on an equal basis, meaningful choice among alternatives, deliberation on the merits, and impact on actual decisions. The third locates deliberation historically, from the Athenian Council of 500 BCE through James Madison's Federalist-era hopes for representative refinement in the United States, and presents Deliberative Polling as a modern way to convene a randomly sampled microcosm under balanced conditions. The fourth chapter delivers the empirical core, drawn from the "America in One Room" (p.81) experiments in which nationally representative samples of citizens convened, in person and online, to deliberate on contested policy questions over multi-day events, with their views measured before and after and compared against a control group that did not deliberate. The fifth chapter translates the findings into an institutional agenda. The empirical core is the heart of the book, and it is striking. At the 2019 "America in One Room" event, Republican support for forcing undocumented immigrants to return to their home countries fell 39 points after a weekend of moderated discussion; support for the U.S. immigration policy Deferred Action for Childhood Arrivals rose 25 points among Republicans. Democrats' support for a $15 federal minimum wage fell 24 points as rural participants raised concerns about small-business viability, and Democratic support for a proposed "baby bond" (p.84) program fell 41 points-the largest single movement in the experiment-after participants weighed deficit implications. In the 2021 online climate deliberation]]></description>
 </item>
 <item>
 <title><![CDATA[[OrgSci] Qualitative Research in the Age of AI: Considerations, Critiques, and Craft]]></title>

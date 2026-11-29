@@ -4,12 +4,36 @@
 <title>OB/Management/Psychology - AI x Employee (49 journals)</title>
 <link>https://github.com/</link>
 <description>OB/Management/Psychology - AI x Employee (49 journals)</description>
-<lastBuildDate>Sun, 29 Nov 2026 07:00:39 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 20:22:03 +0000</lastBuildDate>
+<item>
+<title><![CDATA[[MISQ] Bots With Empathy: Reactance Against Emotion-Aware AI Agents In Customer Service]]></title>
+<link>https://doi.org/10.25300/misq/2026/18683</link>
+<guid isPermaLink="false">https://doi.org/10.25300/misq/2026/18683</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<category>MIS Quarterly</category>
+<description><![CDATA[The advance of artificial intelligence (AI) technologies has enabled chatbots to be emotionally responsive. In customer service, expressing empathy is a critical component of employees’ emotional responsiveness and a popular recovery strategy following service failure. However, the impact of empathy expressed by a chatbot is less clear. In this research, we investigate how and why chatbot-expressed empathy after service failure may influence customers’ service evaluations differently from human-expressed empathy. Extending the psychological reactance literature, we propose that an empathetic chatbot may trigger customer reactance due to the unique nature of AI. We further propose that this reactance can undermine perceptions of a chatbot’s competence and warmth, ultimately leading to lower service evaluations. We conducted three experiments to test these predictions. The results support the predicted path through reactance and competence, while the evidence for warmth is mixed. Our theoretical framework and findings illuminate the nuanced and distinct role of empathy expressed by AI chatbots, and they suggest a critical need for chatbot developers and companies deploying emotional AI to be aware of customer reactance.]]></description>
+</item>
+<item>
+<title><![CDATA[[MISQ] When Bots Evaluate Humans: Delegation to Bots and the Reshaping of Authority]]></title>
+<link>https://doi.org/10.25300/misq/2026/18708</link>
+<guid isPermaLink="false">https://doi.org/10.25300/misq/2026/18708</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<category>MIS Quarterly</category>
+<description><![CDATA[Information systems scholars typically frame the delegation of tasks to AI-based bots as a means of improving efficiency and supporting decision-making. Yet when evaluative tasks are delegated to supervisory bots, authority is transferred to them as well. This study examines how such authority, once conferred on bots, is contested and redistributed by humans whose work is subject to the bot’s evaluation. We investigate this process in the context of Wikipedia, an online peer-production community in which an antivandalism bot was given the task of autonomously reverting vandalized, i.e., maliciously edited, contributions. Drawing on the concept of performative authority, we traced how community members negotiated the enactment of the bot’s newfound authority with the bot’s developers through authority-negotiation design moves. We found that these moves were the outcome of a recursive process marked by the redistribution of authority among actors in decisions about vandalism, the institutionalization of structures that shaped influence over authority, and the evolving actions of the bot itself, which triggered renewed contestation over time. Within the context of a peer-production community, our study offers fresh insight into how authority delegated to bots evolves as a dynamic co-creation process after delegation and how humans reclaim authority once it has been ceded to a supervisory bot. We shed light on how humans preserve authority, professional discretion, and the meaningfulness of their work in AI-mediated settings.]]></description>
+</item>
+<item>
+<title><![CDATA[[MISQ] Why Machine Learning Needs Theoretical Guidance to Support Future Theory Building]]></title>
+<link>https://doi.org/10.25300/misq/2025/18900</link>
+<guid isPermaLink="false">https://doi.org/10.25300/misq/2025/18900</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+<category>MIS Quarterly</category>
+<description><![CDATA[Machine learning has long held intuitive appeal in aiding theory building, owing to its capacity to automatically uncover intricate patterns from vast amounts of observed data. Yet recent literature in organizational research has acknowledged a potential hurdle in utilizing machine learning for theory building: a lack of consistency in the machine learning output. This means that the same machine learning algorithm could learn predictively accurate yet theoretically contradictory patterns when applied to different samples from the same population, or even when run multiple times on the same sample. This article aims to address the fundamental question of whether, when, and how predictive accuracy implies theoretical pertinence in the context of using machine learning to support inductive theory building. Specifically, we offer theoretical arguments to establish the importance of ensuring that a machine learning algorithm’s assumptions regarding input data are properly aligned with the phenomena being studied. Building on these arguments, we develop a 2×2 framework that outlines the conditions under which four distinct types of machine learning algorithms may be better suited to facilitate inductive theory building in behavioral and organizational research.]]></description>
+</item>
 <item>
 <title><![CDATA[[JVB] Daily job crafting with generative artificial intelligence: Implications for work meaningfulness and engagement]]></title>
 <link>https://www.sciencedirect.com/science/article/pii/S0001879126000916?dgcid=rss_sd_all</link>
 <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0001879126000916?dgcid=rss_sd_all</guid>
-<pubDate>Sun, 29 Nov 2026 07:00:38 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 20:22:01 +0000</pubDate>
 <category>Journal of Vocational Behavior</category>
 <description><![CDATA[ Publication date: December 2026   Source:  Journal of Vocational Behavior, Volume 171  Author(s): Neris Güven, Wendelien van Eerde, Almasa Sarabi, Corine Boon ]]></description>
 </item>
@@ -17,7 +41,7 @@
 <title><![CDATA[[LQ] Psychological Reactions to Subordinates’ LLM Use at Work]]></title>
 <link>https://www.sciencedirect.com/science/article/pii/S1048984326000639?dgcid=rss_sd_all</link>
 <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S1048984326000639?dgcid=rss_sd_all</guid>
-<pubDate>Sun, 29 Nov 2026 07:00:16 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 20:21:39 +0000</pubDate>
 <category>Leadership Quarterly</category>
 <description><![CDATA[ Publication date: December 2026   Source:  The Leadership Quarterly, Volume 37, Issue 6  Author(s): Samuel Meyers, Roman Briker, Yochanan E. Bigman ]]></description>
 </item>
@@ -25,7 +49,7 @@
 <title><![CDATA[[LQ] Toward AI leadership: A systematic literature review of leadership behaviors enacted by conversational agents in psychosocial interventions]]></title>
 <link>https://www.sciencedirect.com/science/article/pii/S1048984326000743?dgcid=rss_sd_all</link>
 <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S1048984326000743?dgcid=rss_sd_all</guid>
-<pubDate>Sun, 29 Nov 2026 07:00:16 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 20:21:39 +0000</pubDate>
 <category>Leadership Quarterly</category>
 <description><![CDATA[ Publication date: January 2027   Source:  The Leadership Quarterly, Volume 38, Issue 1  Author(s): Sebastian Moder, Türkü Erengin, Simon Liegl, Markus Langer ]]></description>
 </item>
@@ -33,7 +57,7 @@
 <title><![CDATA[[RP] Synergistic gains between high skilled labor and workplace automation: The case of corporate innovation]]></title>
 <link>https://www.sciencedirect.com/science/article/pii/S0048733326002507?dgcid=rss_sd_all</link>
 <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0048733326002507?dgcid=rss_sd_all</guid>
-<pubDate>Sun, 29 Nov 2026 07:00:12 +0000</pubDate>
+<pubDate>Sun, 29 Nov 2026 20:21:36 +0000</pubDate>
 <category>Research Policy</category>
 <description><![CDATA[ Publication date: January 2027   Source:  Research Policy, Volume 56, Issue 1  Author(s): Shiu-Yik Au, Gunchang Kim, Andréanne Tremblay ]]></description>
 </item>
