@@ -4,12 +4,12 @@
 <title>OB/Management/Psychology - AI x Employee (49 journals)</title>
 <link>https://github.com/</link>
 <description>OB/Management/Psychology - AI x Employee (49 journals)</description>
-<lastBuildDate>Tue, 08 Dec 2026 18:03:17 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 10:58:20 +0000</lastBuildDate>
 <item>
 <title><![CDATA[[JVB] Daily job crafting with generative artificial intelligence: Implications for work meaningfulness and engagement]]></title>
 <link>https://www.sciencedirect.com/science/article/pii/S0001879126000916?dgcid=rss_sd_all</link>
 <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0001879126000916?dgcid=rss_sd_all</guid>
-<pubDate>Tue, 08 Dec 2026 18:03:15 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 10:58:19 +0000</pubDate>
 <category>Journal of Vocational Behavior</category>
 <description><![CDATA[ Publication date: December 2026   Source:  Journal of Vocational Behavior, Volume 171  Author(s): Neris Güven, Wendelien van Eerde, Almasa Sarabi, Corine Boon ]]></description>
 </item>
@@ -17,7 +17,7 @@
 <title><![CDATA[[LQ] Psychological Reactions to Subordinates’ LLM Use at Work]]></title>
 <link>https://www.sciencedirect.com/science/article/pii/S1048984326000639?dgcid=rss_sd_all</link>
 <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S1048984326000639?dgcid=rss_sd_all</guid>
-<pubDate>Tue, 08 Dec 2026 18:02:48 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 10:57:54 +0000</pubDate>
 <category>Leadership Quarterly</category>
 <description><![CDATA[ Publication date: December 2026   Source:  The Leadership Quarterly, Volume 37, Issue 6  Author(s): Samuel Meyers, Roman Briker, Yochanan E. Bigman ]]></description>
 </item>
@@ -25,7 +25,7 @@
 <title><![CDATA[[LQ] Toward AI leadership: A systematic literature review of leadership behaviors enacted by conversational agents in psychosocial interventions]]></title>
 <link>https://www.sciencedirect.com/science/article/pii/S1048984326000743?dgcid=rss_sd_all</link>
 <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S1048984326000743?dgcid=rss_sd_all</guid>
-<pubDate>Tue, 08 Dec 2026 18:02:48 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 10:57:54 +0000</pubDate>
 <category>Leadership Quarterly</category>
 <description><![CDATA[ Publication date: January 2027   Source:  The Leadership Quarterly, Volume 38, Issue 1  Author(s): Sebastian Moder, Türkü Erengin, Simon Liegl, Markus Langer ]]></description>
 </item>
@@ -33,7 +33,7 @@
 <title><![CDATA[[RP] Synergistic gains between high skilled labor and workplace automation: The case of corporate innovation]]></title>
 <link>https://www.sciencedirect.com/science/article/pii/S0048733326002507?dgcid=rss_sd_all</link>
 <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0048733326002507?dgcid=rss_sd_all</guid>
-<pubDate>Tue, 08 Dec 2026 18:02:45 +0000</pubDate>
+<pubDate>Wed, 09 Dec 2026 10:57:52 +0000</pubDate>
 <category>Research Policy</category>
 <description><![CDATA[ Publication date: January 2027   Source:  Research Policy, Volume 56, Issue 1  Author(s): Shiu-Yik Au, Gunchang Kim, Andréanne Tremblay ]]></description>
 </item>
@@ -44,6 +44,14 @@
 <pubDate>Tue, 08 Dec 2026 01:29:58 -0800</pubDate>
 <category>Human Resource Management Journal (UK)</category>
 <description><![CDATA[Human Resource Management Journal, EarlyView. ]]></description>
+</item>
+<item>
+<title><![CDATA[[ISR] A Structural Analysis of Bitcoin Cash’s Emergency Difficulty Adjustment Algorithm]]></title>
+<link>https://doi.org/10.1287/isre.2023.0613</link>
+<guid isPermaLink="false">https://doi.org/10.1287/isre.2023.0613</guid>
+<pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+<category>Information Systems Research</category>
+<description><![CDATA[Forked proof-of-work blockchains face a cold-start problem. Although miners can easily move hash power to the new chain, they have little incentive to do so when the parent chain is more valuable, liquid, and stable. Bitcoin Cash, created through a contentious Bitcoin fork in August 2017, inherited Bitcoin’s mining protocol and difficulty adjustment algorithm (DAA). To attract miners, Bitcoin Cash introduced an Emergency Difficulty Adjustment (EDA) algorithm that temporarily lowered mining difficulty when block production slowed. This paper studies how miners responded to EDA and what their responses imply for the design of difficulty adjustment mechanisms in forked blockchains. We develop and estimate a dynamic game of Bitcoin and Bitcoin Cash mining using public blockchain data from April 2017 to February 2018. In the model, each miner makes mining decisions based on closed-form mining profits and the payoff from competition, where competition refers to competing miners’ mining activities on the same chain. Our estimates show that under the standard DAA environment, competition positively contributes to miners’ payoffs in both Bitcoin and Bitcoin Cash mining. Under Bitcoin Cash’s EDA environment, however, this positive effect disappears. By lowering difficulty after slow block production, EDA encouraged miners to wait for difficulty cuts and then mine Bitcoin Cash in bursts, thereby distorting the payoff role of competition. Counterfactual simulations further show that a smoother EDA would move block generation closer to the protocol target. This study contributes to the literature on the blockchain mining market and the design of EDA for blockchain forks, offering valuable managerial insights for the cold start of blockchain forks.]]></description>
 </item>
 <item>
 <title><![CDATA[[MISQ] Bots With Empathy: Reactance Against Emotion-Aware AI Agents In Customer Service]]></title>
