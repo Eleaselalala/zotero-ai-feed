@@ -4,12 +4,12 @@
 <title>OB/Management/Psychology - AI tracked (49 journals)</title>
 <link>https://github.com/</link>
 <description>OB/Management/Psychology - AI tracked (49 journals)</description>
-<lastBuildDate>Sun, 20 Dec 2026 21:24:48 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 05:10:06 +0000</lastBuildDate>
 <item>
 <title><![CDATA[[JVB] Daily job crafting with generative artificial intelligence: Implications for work meaningfulness and engagement]]></title>
 <link>https://www.sciencedirect.com/science/article/pii/S0001879126000916?dgcid=rss_sd_all</link>
 <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0001879126000916?dgcid=rss_sd_all</guid>
-<pubDate>Sun, 20 Dec 2026 21:24:47 +0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 05:10:04 +0000</pubDate>
 <category>Journal of Vocational Behavior</category>
 <description><![CDATA[ Publication date: December 2026   Source:  Journal of Vocational Behavior, Volume 171  Author(s): Neris Güven, Wendelien van Eerde, Almasa Sarabi, Corine Boon ]]></description>
 </item>
@@ -17,7 +17,7 @@
 <title><![CDATA[[LQ] Psychological Reactions to Subordinates’ LLM Use at Work]]></title>
 <link>https://www.sciencedirect.com/science/article/pii/S1048984326000639?dgcid=rss_sd_all</link>
 <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S1048984326000639?dgcid=rss_sd_all</guid>
-<pubDate>Sun, 20 Dec 2026 21:24:27 +0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 05:09:37 +0000</pubDate>
 <category>Leadership Quarterly</category>
 <description><![CDATA[ Publication date: December 2026   Source:  The Leadership Quarterly, Volume 37, Issue 6  Author(s): Samuel Meyers, Roman Briker, Yochanan E. Bigman ]]></description>
 </item>
@@ -25,7 +25,7 @@
 <title><![CDATA[[LQ] Toward AI leadership: A systematic literature review of leadership behaviors enacted by conversational agents in psychosocial interventions]]></title>
 <link>https://www.sciencedirect.com/science/article/pii/S1048984326000743?dgcid=rss_sd_all</link>
 <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S1048984326000743?dgcid=rss_sd_all</guid>
-<pubDate>Sun, 20 Dec 2026 21:24:27 +0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 05:09:37 +0000</pubDate>
 <category>Leadership Quarterly</category>
 <description><![CDATA[ Publication date: January 2027   Source:  The Leadership Quarterly, Volume 38, Issue 1  Author(s): Sebastian Moder, Türkü Erengin, Simon Liegl, Markus Langer ]]></description>
 </item>
@@ -33,7 +33,7 @@
 <title><![CDATA[[RP] Synergistic gains between high skilled labor and workplace automation: The case of corporate innovation]]></title>
 <link>https://www.sciencedirect.com/science/article/pii/S0048733326002507?dgcid=rss_sd_all</link>
 <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0048733326002507?dgcid=rss_sd_all</guid>
-<pubDate>Sun, 20 Dec 2026 21:24:24 +0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 05:09:34 +0000</pubDate>
 <category>Research Policy</category>
 <description><![CDATA[ Publication date: January 2027   Source:  Research Policy, Volume 56, Issue 1  Author(s): Shiu-Yik Au, Gunchang Kim, Andréanne Tremblay ]]></description>
 </item>
@@ -41,7 +41,7 @@
 <title><![CDATA[[RP] Does training in AI affect PhD students' careers? Evidence from France]]></title>
 <link>https://www.sciencedirect.com/science/article/pii/S0048733326002581?dgcid=rss_sd_all</link>
 <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0048733326002581?dgcid=rss_sd_all</guid>
-<pubDate>Sun, 20 Dec 2026 21:24:24 +0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 05:09:34 +0000</pubDate>
 <category>Research Policy</category>
 <description><![CDATA[ Publication date: March 2027   Source:  Research Policy, Volume 56, Issue 2  Author(s): Pierre Boutros, Eliana Diodati, Michele Pezzoni, Fabiana Visentin ]]></description>
 </item>
@@ -49,7 +49,7 @@
 <title><![CDATA[[JSIS] Do public opinions about ethics, layoffs, and hiring influence stock-market reactions to AI investment announcements? insights from 2010-2023]]></title>
 <link>https://www.sciencedirect.com/science/article/pii/S0963868726000442?dgcid=rss_sd_all</link>
 <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0963868726000442?dgcid=rss_sd_all</guid>
-<pubDate>Sun, 20 Dec 2026 21:24:24 +0000</pubDate>
+<pubDate>Mon, 21 Dec 2026 05:09:34 +0000</pubDate>
 <category>Journal of Strategic Information Systems</category>
 <description><![CDATA[ Publication date: December 2026   Source:  The Journal of Strategic Information Systems, Volume 35, Issue 4  Author(s): Ankur Arora, Rajiv Sabherwal ]]></description>
 </item>
@@ -934,22 +934,6 @@
 <pubDate>Thu, 24 Sep 2026 00:00:00 +0000</pubDate>
 <category>Information Systems Research</category>
 <description><![CDATA[Generative AI holds great promise for reshaping software development. We examine the impact of GitHub Copilot, a generative AI pair programmer, on collaborative open-source software (OSS) development, where developers voluntarily contribute and collaborate on projects. Using GitHub’s proprietary Copilot usage data combined with public OSS data from GitHub, we find that Copilot increases project-level code contributions by expanding developer participation and increasing code contributed by individual developers. However, these gains lead to increase in time to coordinate, review and integrate code. Overall, Copilot still increases the amount of code that is integrated in a timely manner, but the benefits are unevenly distributed. Core developers (highly active contributors) gain more from Copilot, whereas contributions from peripheral developers (occasional contributors) require relatively more coordination time. These findings suggest that as AI increasingly reduces the cost of producing code, coordination and integration may become more important constraints in software development. Organizations and OSS communities should therefore complement AI adoption with governance structures and coordination processes that facilitate code integration and support peripheral developers. More broadly, as AI increasingly automates routine coding activities, organizational processes and team structures may become critical determinants of the returns to generative AI adoption.]]></description>
-</item>
-<item>
-<title><![CDATA[[ISR] How Platform Workers Contest Algorithmic Management: Theorizing the Dynamics of Algoactivistic Practices]]></title>
-<link>https://doi.org/10.1287/isre.2024.0927</link>
-<guid isPermaLink="false">https://doi.org/10.1287/isre.2024.0927</guid>
-<pubDate>Mon, 21 Sep 2026 00:00:00 +0000</pubDate>
-<category>Information Systems Research</category>
-<description><![CDATA[Algorithmic management (AM) has become a defining feature of online labor platforms. Workers contest AM through a range of practices—a phenomenon we refer to as worker algoactivism. Existing debates portray algoactivistic practices as uniformly accessible and primarily reactive resistance directed at AM systems. Our study paints a more complex picture. Drawing on the case of Uber and using a computer-assisted, grounded-theory approach, we show how platforms’ AM reconfigurations and worker algoactivism co-evolve over time. We also show that workers’ ability to engage in different forms of algoactivism—self-optimizing, distancing, and confronting—depends on their capacity to mobilize resources, including algorithmic literacy, labor market alternatives, and collective voice. Beyond their resource requirements, the three forms differ in their logics, targets, and durability. Our findings have implications for platform providers and policymakers. Platform providers should anticipate that AM reconfigurations will fuel recurring dynamics of worker algoactivism and should not interpret worker inaction as evidence of compliance or consent. Policymakers should recognize that regulation of AM systems requires not only system transparency but also interventions that strengthen workers’ access to key resources. Doing so can reduce resource-based inequalities in the ability to contest AM and foster fairer, more sustainable platform work.]]></description>
-</item>
-<item>
-<title><![CDATA[[NHB] How AI companions could deepen social inequality]]></title>
-<link>https://doi.org/10.1038/s41562-026-02538-w</link>
-<guid isPermaLink="false">https://doi.org/10.1038/s41562-026-02538-w</guid>
-<pubDate>Mon, 21 Sep 2026 00:00:00 +0000</pubDate>
-<category>Nature Human Behaviour</category>
-<description><![CDATA[]]></description>
 </item>
 <item>
 <title><![CDATA[[HRM] The Alignment Paradox: A Theory of AI‐Driven Misalignment in HR Systems]]></title>
