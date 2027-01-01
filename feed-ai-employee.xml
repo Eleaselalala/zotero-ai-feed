@@ -4,12 +4,12 @@
 <title>OB/Management/Psychology - AI x Employee (49 journals)</title>
 <link>https://github.com/</link>
 <description>OB/Management/Psychology - AI x Employee (49 journals)</description>
-<lastBuildDate>Thu, 31 Dec 2026 23:24:23 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 06:25:34 +0000</lastBuildDate>
 <item>
 <title><![CDATA[[JVB] Daily job crafting with generative artificial intelligence: Implications for work meaningfulness and engagement]]></title>
 <link>https://www.sciencedirect.com/science/article/pii/S0001879126000916?dgcid=rss_sd_all</link>
 <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0001879126000916?dgcid=rss_sd_all</guid>
-<pubDate>Thu, 31 Dec 2026 23:24:21 +0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 06:25:32 +0000</pubDate>
 <category>Journal of Vocational Behavior</category>
 <description><![CDATA[ Publication date: December 2026   Source:  Journal of Vocational Behavior, Volume 171  Author(s): Neris Güven, Wendelien van Eerde, Almasa Sarabi, Corine Boon ]]></description>
 </item>
@@ -17,7 +17,7 @@
 <title><![CDATA[[LQ] Psychological Reactions to Subordinates’ LLM Use at Work]]></title>
 <link>https://www.sciencedirect.com/science/article/pii/S1048984326000639?dgcid=rss_sd_all</link>
 <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S1048984326000639?dgcid=rss_sd_all</guid>
-<pubDate>Thu, 31 Dec 2026 23:23:58 +0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 06:25:10 +0000</pubDate>
 <category>Leadership Quarterly</category>
 <description><![CDATA[ Publication date: December 2026   Source:  The Leadership Quarterly, Volume 37, Issue 6  Author(s): Samuel Meyers, Roman Briker, Yochanan E. Bigman ]]></description>
 </item>
@@ -25,7 +25,7 @@
 <title><![CDATA[[LQ] Toward AI leadership: A systematic literature review of leadership behaviors enacted by conversational agents in psychosocial interventions]]></title>
 <link>https://www.sciencedirect.com/science/article/pii/S1048984326000743?dgcid=rss_sd_all</link>
 <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S1048984326000743?dgcid=rss_sd_all</guid>
-<pubDate>Thu, 31 Dec 2026 23:23:58 +0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 06:25:10 +0000</pubDate>
 <category>Leadership Quarterly</category>
 <description><![CDATA[ Publication date: January 2027   Source:  The Leadership Quarterly, Volume 38, Issue 1  Author(s): Sebastian Moder, Türkü Erengin, Simon Liegl, Markus Langer ]]></description>
 </item>
@@ -33,7 +33,7 @@
 <title><![CDATA[[RP] Synergistic gains between high skilled labor and workplace automation: The case of corporate innovation]]></title>
 <link>https://www.sciencedirect.com/science/article/pii/S0048733326002507?dgcid=rss_sd_all</link>
 <guid isPermaLink="false">https://www.sciencedirect.com/science/article/pii/S0048733326002507?dgcid=rss_sd_all</guid>
-<pubDate>Thu, 31 Dec 2026 23:23:54 +0000</pubDate>
+<pubDate>Fri, 01 Jan 2027 06:25:07 +0000</pubDate>
 <category>Research Policy</category>
 <description><![CDATA[ Publication date: January 2027   Source:  Research Policy, Volume 56, Issue 1  Author(s): Shiu-Yik Au, Gunchang Kim, Andréanne Tremblay ]]></description>
 </item>
@@ -436,30 +436,6 @@
 <pubDate>Wed, 07 Oct 2026 00:00:00 +0000</pubDate>
 <category>Journal of Information Technology</category>
 <description><![CDATA[Firms increasingly rely on information technology (IT) to meet regulatory demands, yet information systems research typically examines organizational responses to individual regulations. This leaves unclear how firms adapt when multiple regulations with fragmented purposes simultaneously govern shared data, technologies, and expertise, and when technologies introduced for compliance themselves become objects of regulation. We investigate this problem through an analysis of 624 documents covering 44 major European Union regulatory frameworks, assisted by topic modeling and a large language model, and 60 interviews with experts and senior practitioners in Nordic financial services. We develop the concept of landscape frictions: structural tensions that emerge from the asymmetry between fragmented regulatory purposes and integrated organizational practice. We identify three such frictions and corresponding responses: purposive fragmentation prompts firms to reconcile operational and strategic data governance; recursive dynamics prompt them to design reversible IT architectures; and categorical ambiguity prompts them to translate logics across functions and organizational boundaries. Each response enables compliance while also generating constraints that sustain or intensify other frictions. The study contributes to IS research by shifting the unit of analysis from the bilateral regulation–firm relationship to the regulatory landscape–firm relationship and by explaining the recursive relationship between regulation and IT as an ongoing process rather than a succession of discrete compliance events. For managers and policymakers, the findings identify three landscape-level risks: reconciliation, reversibility, and translation risks, that complement conventional assessments of regulatory and technological risk.]]></description>
-</item>
-<item>
-<title><![CDATA[[JMIS] Knowing is Not Enough: Information Retrievability as a Precondition to Effective LLM Oversight]]></title>
-<link>https://doi.org/10.1080/07421222.2026.2736934</link>
-<guid isPermaLink="false">https://doi.org/10.1080/07421222.2026.2736934</guid>
-<pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate>
-<category>Journal of Management Information Systems</category>
-<description><![CDATA[Large language models (LLMs) are increasingly embedded in organizational work, yet their errors often pass human review. Prior research locates such failures in users’ capability to review LLM output or their engagement in doing so. We develop an alternative, retrieval-based account of human oversight and posit that error detection is more effective when oversight-relevant information is accessible to users at the moment of review. Across two randomized lab-in-the-field experiments with 640 customer-facing employees, we show that self-generated explanations improve error detection and strengthen recall of verification-relevant reasoning, while cues that reactivate such reasoning help sustain detection under repeated LLM use. Theoretically, we identify information retrievability as a distinct precondition for effective oversight and specify generative encoding and cue-supported reactivation as mechanisms that build and sustain it. Practically, lightweight onboarding self-explanations and daily retrieval cues can make human oversight more resilient as LLM use becomes routine.]]></description>
-</item>
-<item>
-<title><![CDATA[[ARP] Understanding Understanding: Reconnecting Theories of Human Semantic Knowledge]]></title>
-<link>https://doi.org/10.1146/annurev-psych-032526-071359</link>
-<guid isPermaLink="false">https://doi.org/10.1146/annurev-psych-032526-071359</guid>
-<pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate>
-<category>Annual Review of Psychology</category>
-<description><![CDATA[At the close of the twentieth century, human semantic memory was thought to be organized around dedicated, domain-specific modules operating independently of one another and of perception, action, and much of language. The intervening years have marked a transition toward a more holistic view in which semantics emerges from learned mappings among sensory, motor, and language representations, with recent work beginning to integrate semantic representation with theories of cognitive control and attention. This article reviews the reasons for this remarkable change in perspective, provides a snapshot of our current understanding of semantics in the mind and brain, and considers how this understanding may change in light of new innovations in artificial intelligence.]]></description>
-</item>
-<item>
-<title><![CDATA[[BBS] Beyond neurocentrism: situating cognition within the metabolic demands of the whole organism]]></title>
-<link>https://doi.org/10.1017/s0140525x26106219</link>
-<guid isPermaLink="false">https://doi.org/10.1017/s0140525x26106219</guid>
-<pubDate>Fri, 02 Oct 2026 00:00:00 +0000</pubDate>
-<category>Behavioral and Brain Sciences</category>
-<description><![CDATA[We reorient Haueis and Colaço's metabolic framework of cognitive modeling by drawing on neuroscientific evidence from animal motor control, reinforcement learning, and decision-making to show that cognition emerged to serve the metabolic demands of the whole organism, rather than those of the brain alone. We also illustrate the generative value of our reframing to model cognition in artificial systems.]]></description>
 </item>
 <item>
 <title><![CDATA[[IR] Artificial Intelligence‐Related Digital Skills and Employment Outcomes for Underrepresented Women]]></title>
